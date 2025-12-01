@@ -1,0 +1,9 @@
+{
+  "name": "InfraCore Enterprise",
+  "description": "High-scale construction management system bridging site execution and business strategy.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
